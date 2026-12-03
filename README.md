@@ -3,7 +3,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=110&section=header&text=Welcome%20to%20Daniel%20Oliveira's%20Hub&fontSize=24&fontColor=ffffff&fontAlign=50&fontAlignY=38&desc=Data%20Analyst%20%7C%20Full-Stack%20Developer%20%E2%80%A2%20Belo%20Horizonte,%20MG&descAlign=50&descAlignY=66&descSize=13&descColor=8b949e" />
 </div>
 
-<!-- 2. ESTATÍSTICAS E SEQUÊNCIA (LOGO ABAIXO DO BANNER) -->
+<!-- 2. ESTATÍSTICAS E SEQUÊNCIA -->
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="middle">
@@ -15,17 +15,7 @@
   </tr>
 </table>
 
-<!-- 3. GRÁFICO DE CONTRIBUIÇÕES EM LARGURA TOTAL -->
-<table width="100%">
-  <tr>
-    <td>
-      <strong>Contributions</strong><br><br>
-      <img width="100%" src="https://ghchart.rshah.org/3fb950/danielof21" alt="Gráfico de Contribuições" />
-    </td>
-  </tr>
-</table>
-
-<!-- 4. CORE TECHNOLOGIES (ESQUERDA) + GRÁFICO DE ROSCA (DIREITA) -->
+<!-- 3. CORE TECHNOLOGIES (ESQUERDA) + GRÁFICO DE ROSCA (DIREITA) -->
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
