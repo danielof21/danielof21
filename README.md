@@ -1,6 +1,7 @@
 <!-- Banner de topo centralizado -->
+<!-- Banner de topo centralizado -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=115&section=header&text=Welcome%20to%20Daniel%20Oliveira's%20Hub&fontSize=26&fontColor=ffffff&fontAlign=0.5&fontAlignY=40&desc=Data%20Analyst%20%7C%20Full-Stack%20Developer%20%E2%80%A2%20Belo%20Horizonte,%20MG&descAlign=0.5&descAlignY=68&descSize=14&descColor=8b949e" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=115&section=header&text=Welcome%20to%20Daniel%20Oliveira's%20Hub&fontSize=24&fontColor=ffffff&fontAlign=50&fontAlignY=40&desc=Data%20Analyst%20%7C%20Full-Stack%20Developer%20%E2%80%A2%20Belo%20Horizonte,%20MG&descAlign=50&descAlignY=68&descSize=13&descColor=8b949e" />
 </div>
 
 <!-- Bloco de Tecnologias + Gráfico de Linguagens lado a lado -->
