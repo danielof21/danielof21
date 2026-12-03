@@ -1,9 +1,9 @@
-<!-- Cabeçalho estilo Hub -->
+<!-- Banner de topo centralizado -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=110&section=header&text=Welcome%20to%20Daniel%20Oliveira's%20Hub&fontSize=26&fontColor=ffffff&fontAlign=0.06&fontAlignY=42&desc=Data%20Analyst%20%7C%20Full-Stack%20Developer%20%E2%80%A2%20Belo%20Horizonte,%20MG&descAlign=0.06&descAlignY=68&descSize=14&descColor=8b949e" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=115&section=header&text=Welcome%20to%20Daniel%20Oliveira's%20Hub&fontSize=26&fontColor=ffffff&fontAlign=0.5&fontAlignY=40&desc=Data%20Analyst%20%7C%20Full-Stack%20Developer%20%E2%80%A2%20Belo%20Horizonte,%20MG&descAlign=0.5&descAlignY=68&descSize=14&descColor=8b949e" />
 </div>
 
-<!-- Bloco de Tecnologias + Gráfico de Rosca (Donut) lado a lado -->
+<!-- Bloco de Tecnologias + Gráfico de Linguagens lado a lado -->
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
@@ -17,13 +17,20 @@
       <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
       <img src="https://img.shields.io/badge/Power%20BI-161b22?style=for-the-badge&logo=powerbi&logoColor=F2C811" />
     </td>
-    <td width="50%" align="center" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=danielof21&layout=donut&theme=dark&bg_color=0d1117&border_color=30363d&title_color=ffffff&text_color=c9d1d9&langs_count=5" alt="Top Languages" />
+    <td width="50%" align="center" valign="middle">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=danielof21&theme=github_dark" alt="Top Languages" />
     </td>
   </tr>
 </table>
 
-<!-- Card de Estatísticas Gerais -->
-<p align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=danielof21&show_icons=true&theme=dark&bg_color=0d1117&border_color=30363d&title_color=ffffff&icon_color=3fb950&text_color=c9d1d9&include_all_commits=true&count_private=true" />
-</p>
+<!-- Card de Estatísticas e Sequência de Contribuições -->
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=danielof21&theme=github_dark" alt="GitHub Stats" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img width="100%" src="https://streak-stats.demolab.com?user=danielof21&theme=github-dark-blue&hide_border=true&background=0d1117&ring=3fb950&fire=3fb950&currStreakLabel=ffffff" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
